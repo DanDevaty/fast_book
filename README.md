@@ -1,4 +1,25 @@
-# FastBook Reservation System
+<div align="center">
+
+# FastBook — AI-Built Reservation System
+
+### Full-stack booking app for small businesses — built in 1 day with AI tools.
+
+![FastBook Demo](./screenshots/booking.png)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel)](https://fastbook.vercel.app)
+[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://djangoproject.com)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
+
+</div>
+
+---
+
+## What is this?
+
+A reservation system for small businesses (salons, massage studios, car services).
+Customers book online in 4 steps — admin manages everything from a dashboard.
+
+**Built with GitHub Copilot Pro + Gemini in ~1 day.**
 
 A full-stack booking and reservation web app with a React frontend and a Django REST Framework backend. 
 Built using:
@@ -6,7 +27,7 @@ Built using:
 - **Backend**: Django + Django REST Framework + SimpleJWT
 - **Database**: PostgreSQL
 
-## 🚀 Local Setup Instructions
+## Local Setup Instructions
 
 ### Prerequisites
 - Python 3.10+

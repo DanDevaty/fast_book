@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/build/
+.npm/
+
+# Python / Django
+backend/venv/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
